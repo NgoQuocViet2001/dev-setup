@@ -1,0 +1,9 @@
+git
+zsh
+curl
+wget
+build-essential
+ca-certificates
+openssl
+htop
+fzf
